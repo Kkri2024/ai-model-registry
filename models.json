@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-08.3",
+  "version": "2026-12-04.1",
   "providers": {
     "deepseek": {
       "defaultModel": "deepseek-flash",
@@ -24,6 +24,11 @@
     "gemini": {
       "defaultModel": "gemini-3.8-flash",
       "models": [
+        {
+          "id": "gemini-4-hydrogen",
+          "label": "Gemini 4 Hydrogen",
+          "status": "active"
+        },
         {
           "id": "gemini-3.8-flash",
           "label": "Gemini 3.8 Flash",
